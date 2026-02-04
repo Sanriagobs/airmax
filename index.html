@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AirMax</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- Header simple -->
+  <header class="header">
+    <div class="header__content">
+      <div class="brand">
+        <div class="brand__logo">A</div>
+        <div class="brand__text">
+          <strong class="brand__name">AirMax</strong>
+          <span class="brand__tagline">La Mejor Calidad</span>
+        </div>
+      </div>
+
+      <nav class="header__actions">
+        <a class="btn btn--ghost" href="#galeria">Fotos</a>
+        <a class="btn btn--ghost" href="#historia">Historia</a>
+        <a class="btn btn--primary" href="#pedido">Pedir</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero__left">
+        <p class="badge" id="causeBadge">Cruelty-free · Animalista</p>
+
+        <h1 class="hero__title">
+          Productos con <span class="accent">Calidad Precio</span>
+        </h1>
+
+        <p class="hero__subtitle" id="productShort">
+          Descripción corta del producto (1–2 líneas).
+        </p>
+
+        <div class="priceBox">
+          <span class="priceBox__label">Precio</span>
+          <span class="priceBox__value" id="productPrice">$0</span>
+        </div>
+
+        <div class="hero__buttons">
+          <button class="btn btn--primary btn--big" id="buyBtn">Comprar por WhatsApp</button>
+          <a class="btn btn--ghost btn--big" href="#pedido">Dejar mis datos</a>
+        </div>
+
+        <div class="chips">
+          <span class="chip">Material responsable</span>
+          <span class="chip">Calidad verificada</span>
+          <span class="chip">Envíos a tu ciudad Contra Entrega</span>
+        </div>
+      </div>
+
+      <div class="hero__right">
+          <video class="productVideo" controls autoplay muted loop>
+  <source src="video.mp4" type="video/mp4">
+  Tu navegador no soporta video.
+</video>
+
+        <div class="mainImage">
+          <img id="mainPhoto" src="foto1.jpg" alt="Foto principal del producto" />
+        </div>
+
+        <div class="thumbs" id="thumbs">
+          <!-- Miniaturas generadas por JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERÍA -->
+    <section class="section" id="galeria">
+      <h2 class="section__title" id="productName">Nombre del producto</h2>
+      <p class="section__subtitle">Los Mejores AirPods Del Pais.</p>
+
+      <div class="galleryGrid" id="galleryGrid">
+        <!-- Fotos generadas por JS -->
+      </div>
+    </section>
+
+    <!-- DESCRIPCIÓN LARGA / HISTORIA -->
+    <section class="section" id="historia">
+      <h2 class="section__title">Descripción</h2>
+      <p class="section__subtitle">Más detalles para que la gente confíe y compre.</p>
+
+      <div class="longText" id="productLong">
+        <!-- Texto largo generado por JS -->
+      </div>
+
+      <div class="infoGrid">
+        <article class="infoCard">
+          <h3>¿Qué incluye?</h3>
+          <p id="includesText">Estuche con pantalla, cable tipo C, almohadillas y cordón.</p>
+        </article>
+        <article class="infoCard">
+          <h3>Garantía</h3>
+          <p id="warrantyText">31 días por defectos de fábrica. No cubre golpes ni humedad.</p>
+        </article>
+        <article class="infoCard">
+          <h3>Envíos</h3>
+          <p id="shippingText">Envíos a todo Colombia. Con Contraentrega.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- PEDIDO -->
+    <section class="section" id="pedido">
+      <h2 class="section__title">Formulario de pedido</h2>
+      <p class="section__subtitle">Al enviar, te abre WhatsApp con todos los datos listos.</p>
+
+      <form class="form" id="orderForm">
+        <label class="field">
+          Nombre
+          <input name="nombre" required autocomplete="name" />
+        </label>
+
+        <label class="field">
+          WhatsApp
+          <input name="whatsapp" required inputmode="tel" placeholder="Ej: 3001234567" />
+        </label>
+
+        <label class="field">
+          Ciudad
+          <input name="ciudad" required />
+        </label>
+
+        <label class="field field--full">
+          Dirección
+          <input name="direccion" required />
+        </label>
+
+        <label class="field">
+          Cantidad
+          <input name="cantidad" type="number" min="1" value="1" required />
+        </label>
+
+        <label class="field">
+          Comentarios
+          <input name="comentarios" placeholder="Color, referencia, etc" />
+        </label>
+
+        <button class="btn btn--primary btn--big field--full" type="submit">
+          Enviar pedido por WhatsApp
+        </button>
+      </form>
+
+      <p class="note">
+        Tip: Puedes escribir tu historia animalista en “Descripción” para conectar con la gente y vender más.
+      </p>
+    </section>
+
+    <footer class="footer">
+      <small>© <span id="year"></span> Tu Marca · Hecho con causa</small>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
+<video class="productVideo" controls autoplay muted loop>
+  <source src="video.mp4" type="video/mp4">
+  Tu navegador no soporta video.
+</video>
